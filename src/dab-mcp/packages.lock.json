@@ -15,8 +15,8 @@
       },
       "Franthropy.AgentBridge": {
         "type": "Transitive",
-        "resolved": "0.1.0-commit.2077bbf09fd2431cac613f0331feaf69ce599ea0",
-        "contentHash": "cqSdlVTCwAzQavvuZ52ibglx141F732JIE9iupd6AIoYmw1oywhLWVsMOvbYrz5QdIYUxQ03hBMEX6LU5gAdWQ==",
+        "resolved": "0.1.0-commit.7ce4eb3fc133e425ea7b6abdfbd17e4d9773ae25",
+        "contentHash": "csS4Jye4OeebSUYuj553MCwlxHp6CGnvyYCpeizXuH20d2Ivz7CsVHwa70mo8I+oUBYYyUYqce+O/rHs5ZqudQ==",
         "dependencies": {
           "System.Security.Cryptography.ProtectedData": "9.0.0"
         }
@@ -229,7 +229,7 @@
       "dalamudagentbridge": {
         "type": "Project",
         "dependencies": {
-          "Franthropy.AgentBridge": "[0.1.0-commit.2077bbf09fd2431cac613f0331feaf69ce599ea0, 0.1.0-commit.2077bbf09fd2431cac613f0331feaf69ce599ea0]",
+          "Franthropy.AgentBridge": "[0.1.0-commit.7ce4eb3fc133e425ea7b6abdfbd17e4d9773ae25, 0.1.0-commit.7ce4eb3fc133e425ea7b6abdfbd17e4d9773ae25]",
           "Microsoft.Graphics.Win2D": "[1.4.0, )",
           "Microsoft.Windows.CsWinRT": "[2.2.0, )",
           "System.Drawing.Common": "[8.0.0, )",
