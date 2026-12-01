@@ -16,14 +16,14 @@
       },
       "Franthropy.Dalamud": {
         "type": "Direct",
-        "requested": "[0.1.0-commit.42db49c5d33228e16f62a9ea012fb09e2af9c5e0, 0.1.0-commit.42db49c5d33228e16f62a9ea012fb09e2af9c5e0]",
-        "resolved": "0.1.0-commit.42db49c5d33228e16f62a9ea012fb09e2af9c5e0",
-        "contentHash": "nHSZxraH92SoEDJXusK4v60jkzwS7o53eK9gexKa2AxE5Rq0OtsNrfSoMa3zrAr8AQuIka1pGxCdzK2m7KcY1g==",
+        "requested": "[0.1.0-commit.2077bbf09fd2431cac613f0331feaf69ce599ea0, 0.1.0-commit.2077bbf09fd2431cac613f0331feaf69ce599ea0]",
+        "resolved": "0.1.0-commit.2077bbf09fd2431cac613f0331feaf69ce599ea0",
+        "contentHash": "4Fbhq4LYOaWVnE2NqAfu62cvQf1KwPwj7rbzC/FPO8fj5qam3DnwZsnFIwGupnTQPqsXhQnN4E31dtzQ3VgdEA==",
         "dependencies": {
           "ECommons": "3.2.1.15",
-          "Franthropy.AgentBridge": "0.1.0-commit.42db49c5d33228e16f62a9ea012fb09e2af9c5e0",
-          "Franthropy.Filtering": "0.1.0-commit.42db49c5d33228e16f62a9ea012fb09e2af9c5e0",
-          "Franthropy.Observations": "0.1.0-commit.42db49c5d33228e16f62a9ea012fb09e2af9c5e0",
+          "Franthropy.AgentBridge": "0.1.0-commit.2077bbf09fd2431cac613f0331feaf69ce599ea0",
+          "Franthropy.Filtering": "0.1.0-commit.2077bbf09fd2431cac613f0331feaf69ce599ea0",
+          "Franthropy.Observations": "0.1.0-commit.2077bbf09fd2431cac613f0331feaf69ce599ea0",
           "System.Security.Cryptography.ProtectedData": "9.0.0"
         }
       },
@@ -34,21 +34,21 @@
       },
       "Franthropy.AgentBridge": {
         "type": "Transitive",
-        "resolved": "0.1.0-commit.42db49c5d33228e16f62a9ea012fb09e2af9c5e0",
-        "contentHash": "JLZbOJrT3rakzjL1iob9POLC6+z/q/+7uzBAwFn4GywQfhfnkRN1Gd0QP7btEB62ZtyWpWFSE6lfodfpXG9T8g==",
+        "resolved": "0.1.0-commit.2077bbf09fd2431cac613f0331feaf69ce599ea0",
+        "contentHash": "cqSdlVTCwAzQavvuZ52ibglx141F732JIE9iupd6AIoYmw1oywhLWVsMOvbYrz5QdIYUxQ03hBMEX6LU5gAdWQ==",
         "dependencies": {
           "System.Security.Cryptography.ProtectedData": "9.0.0"
         }
       },
       "Franthropy.Filtering": {
         "type": "Transitive",
-        "resolved": "0.1.0-commit.42db49c5d33228e16f62a9ea012fb09e2af9c5e0",
-        "contentHash": "NJ+KMLxmIZBefQJCj0d9PVj8TVlzHVfLE9oxqbxvKZYhPEM9HPgT4ay6nHYL9MAiDUZdW2qQcOCo9hV/u753jw=="
+        "resolved": "0.1.0-commit.2077bbf09fd2431cac613f0331feaf69ce599ea0",
+        "contentHash": "imoUAH4/JkY3zauaBJzG1ORvwECF+DbNlIQo0Hlcjb2gCnOIgYfhQh5VLWqai+DKrxZif0+jXzyIkk1OvRIxjg=="
       },
       "Franthropy.Observations": {
         "type": "Transitive",
-        "resolved": "0.1.0-commit.42db49c5d33228e16f62a9ea012fb09e2af9c5e0",
-        "contentHash": "mpg8m++XiwQrE+RqwScsCvTdHzqpqCHd0pfASejnmRWIggcsctBmLUEzQ4zGjmpwnUKbJUKapQ/9kDZvIqrMlw==",
+        "resolved": "0.1.0-commit.2077bbf09fd2431cac613f0331feaf69ce599ea0",
+        "contentHash": "jNiMuvKCL3XA1EoshJjQoL3cRWWR1akUQ9pn5M2BMRZaEgSws+3DlBEs9mbziVryppB3zFFeCppWLXh4GdO4UA==",
         "dependencies": {
           "Microsoft.Data.Sqlite": "10.0.10",
           "SQLitePCLRaw.bundle_e_sqlite3": "3.0.5"
