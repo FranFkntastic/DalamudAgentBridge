@@ -4,9 +4,9 @@
     "net8.0-windows10.0.26100": {
       "Franthropy.AgentBridge": {
         "type": "Direct",
-        "requested": "[0.1.0-commit.42db49c5d33228e16f62a9ea012fb09e2af9c5e0, 0.1.0-commit.42db49c5d33228e16f62a9ea012fb09e2af9c5e0]",
-        "resolved": "0.1.0-commit.42db49c5d33228e16f62a9ea012fb09e2af9c5e0",
-        "contentHash": "JLZbOJrT3rakzjL1iob9POLC6+z/q/+7uzBAwFn4GywQfhfnkRN1Gd0QP7btEB62ZtyWpWFSE6lfodfpXG9T8g==",
+        "requested": "[0.1.0-commit.2077bbf09fd2431cac613f0331feaf69ce599ea0, 0.1.0-commit.2077bbf09fd2431cac613f0331feaf69ce599ea0]",
+        "resolved": "0.1.0-commit.2077bbf09fd2431cac613f0331feaf69ce599ea0",
+        "contentHash": "cqSdlVTCwAzQavvuZ52ibglx141F732JIE9iupd6AIoYmw1oywhLWVsMOvbYrz5QdIYUxQ03hBMEX6LU5gAdWQ==",
         "dependencies": {
           "System.Security.Cryptography.ProtectedData": "9.0.0"
         }
